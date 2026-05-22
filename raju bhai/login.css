@@ -1,0 +1,18 @@
+body{
+   height:300 vh;
+   background-image: url(bg.jpeg);
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+fieldset{
+   align-items: center;
+   margin: top 200px;
+   backdrop-filter:blur(5px);
+   /* color: white; */
+}
+input{
+   text-align: right;
+   /* background-position: right 10px; */
+}
